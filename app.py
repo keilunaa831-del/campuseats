@@ -17,12 +17,13 @@ def save_favs(fav_list):
 
 LANGS = {
     "🇺🇸 English": {
-        "title": "🍢 CampusEats: Multilingual Campus Food Guide",
-        "sub": "💛 Discover convenience stores, street food & restaurants near Feng Chia University! 💛",
+        "title": "🍢 CampusEats: Multilingual Campus Food & Drink Guide",
+        "sub": "💛 Discover street food, bubble tea, cafés & restaurants near Feng Chia University! 💛",
         "filt": "🍋 Smart Filters", "bud": "💰 Price Range (NTD)",
-        "bud_opts": ["All Prices", "Under $100", "$100 – $200", "$200 – $500", "Over $500 ($500+)"],
+        "bud_opts": ["All Prices", "Under $100", "$100 – $200", "$200 – $500", "Over $500 ($500+)", "✏️ Custom Min–Max"],
+        "min_p": "Min (NTD)", "max_p": "Max (NTD)",
         "tier": "🏪 Dining Level",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 Max Walk (mins)", "diet": "🥗 Dietary Filter",
         "diet_opts": ["All", "Halal / No Pork", "Vegetarian"],
         "tabs": ["🍽️ 1. Discover", "🎡 2. Spin the Wheel", "❤️ 3. Favorites", "➕ 4. Add Spot"],
@@ -30,95 +31,99 @@ LANGS = {
         "sort_opts": ["⭐ Highest Rated", "💰 Lowest Price", "🚶 Closest"],
         "map": "📍 Google Maps", "save": "❤️ Save", "rem": "💔 Remove",
         "t_save": "❤️ Saved to Favorites! ✨", "t_rem": "💔 Removed!",
-        "w_title": "🎡 Spin the Wheel! Random Food Picker",
+        "w_title": "🎡 Spin the Wheel! Random Food & Drink Picker",
         "w_desc": "🔊 Turn on volume for suspenseful ticking & winning fanfare!",
         "w_btn": "🎲 SPIN NOW!", "w_win": "🎉 Today's Lucky Pick:",
         "none": "No spots match your current filters!",
         "f_title": "❤️ My Saved Favorites", "f_empty": "💛 No favorites yet. Save some from Tab 1!",
-        "a_title": "➕ Recommend a Campus Spot", "a_desc": "Share your favorite food near campus!",
-        "fn": "Food / Venue Name", "fc": "Dining Level", "fd": "Dietary Tag",
-        "fp": "Price (NTD)", "fw": "Walk (mins)", "fr": "What is this food & review?",
+        "a_title": "➕ Recommend a Campus Spot", "a_desc": "Share your favorite food or drink near campus!",
+        "fn": "Food / Drink / Venue Name", "fc": "Dining Level", "fd": "Dietary Tag",
+        "fp": "Price (NTD)", "fw": "Walk (mins)", "fr": "What is this item & review?",
         "fsub": "🚀 Add Spot", "fok": "✅ Added! Check Tab 1 or the Wheel!"
     },
     "🇹🇼 繁體中文": {
-        "title": "🍢 CampusEats：校園多語言美食推薦系統",
-        "sub": "💛 涵蓋便利商店、夜市小吃與餐廳等級的逢甲周邊美食指南！ 💛",
+        "title": "🍢 CampusEats：校園多語言美食飲品推薦系統",
+        "sub": "💛 涵蓋便利商店、夜市小吃手搖飲與餐廳咖啡廳的逢甲美食指南！ 💛",
         "filt": "🍋 智慧篩選", "bud": "💰 價格範圍 (NTD)",
-        "bud_opts": ["全部價格 (All)", "100元以下 (<$100)", "100 – 200元", "200 – 500元", "500元以上 ($500+)"],
+        "bud_opts": ["全部價格 (All)", "100元以下 (<$100)", "100 – 200元", "200 – 500元", "500元以上 ($500+)", "✏️ 自訂價格區間"],
+        "min_p": "最低 (NTD)", "max_p": "最高 (NTD)",
         "tier": "🏪 餐廳等級",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 最遠步行 (分鐘)", "diet": "🥗 飲食偏好",
         "diet_opts": ["全部 (All)", "Halal / No Pork 清真無豬肉", "Vegetarian 素食"],
         "tabs": ["🍽️ 1. 探索美食", "🎡 2. 美食轉盤", "❤️ 3. 我的最愛", "➕ 4. 推薦美食"],
-        "show": "✨ 共顯示 {n} 間推薦美食", "sort": "🔃 排序",
+        "show": "✨ 共顯示 {n} 間推薦美食飲品", "sort": "🔃 排序",
         "sort_opts": ["⭐ 最高評分", "💰 最低價格", "🚶 最近距離"],
         "map": "📍 Google 地圖", "save": "❤️ 收藏", "rem": "💔 取消",
         "t_save": "❤️ 已加入我的最愛！ ✨", "t_rem": "💔 已取消收藏！",
-        "w_title": "🎡 幸運美食大轉盤！",
+        "w_title": "🎡 幸運美食飲品大轉盤！",
         "w_desc": "🔊 開啟音量享受緊張刺激的轉盤音效與中獎音樂！",
         "w_btn": "🎲 開始轉盤！", "w_win": "🎉 今日幸運推薦：",
-        "none": "目前篩選條件下沒有符合的美食！",
-        "f_title": "❤️ 我的最愛美食清單", "f_empty": "💛 尚未收藏任何美食，快去第一頁收藏吧！",
-        "a_title": "➕ 推薦校園周邊新美食", "a_desc": "把你的逢甲口袋名單分享給全班同學！",
-        "fn": "美食 / 店家名稱", "fc": "餐廳等級", "fd": "飲食標籤",
-        "fp": "價格 (NTD)", "fw": "步行 (分鐘)", "fr": "食物介紹與評價",
-        "fsub": "🚀 新增美食", "fok": "✅ 新增成功！快去探索美食或轉盤看看！"
+        "none": "目前篩選條件下沒有符合的項目！",
+        "f_title": "❤️ 我的最愛清單", "f_empty": "💛 尚未收藏任何項目，快去第一頁收藏吧！",
+        "a_title": "➕ 推薦校園周邊新美食或飲品", "a_desc": "把你的逢甲口袋名單分享給全班同學！",
+        "fn": "美食 / 飲品 / 店家名稱", "fc": "餐廳等級", "fd": "飲食標籤",
+        "fp": "價格 (NTD)", "fw": "步行 (分鐘)", "fr": "食物飲品介紹與評價",
+        "fsub": "🚀 新增推薦", "fok": "✅ 新增成功！快去探索美食或轉盤看看！"
     },
     "🇮🇩 Bahasa Indonesia": {
-        "title": "🍢 CampusEats: Panduan Kuliner Kampus Multibahasa",
-        "sub": "💛 Pilihan minimarket, street food & restoran di sekitar Universitas Feng Chia! 💛",
+        "title": "🍢 CampusEats: Panduan Kuliner & Minuman Kampus",
+        "sub": "💛 Pilihan jajanan, boba, kafe & restoran di sekitar Universitas Feng Chia! 💛",
         "filt": "🍋 Filter Pintar", "bud": "💰 Rentang Harga (NTD)",
-        "bud_opts": ["Semua Harga", "Di bawah $100", "$100 – $200", "$200 – $500", "Di atas $500 ($500+)"],
+        "bud_opts": ["Semua Harga", "Di bawah $100", "$100 – $200", "$200 – $500", "Di atas $500 ($500+)", "✏️ Ketik Harga Sendiri"],
+        "min_p": "Min (NTD)", "max_p": "Maks (NTD)",
         "tier": "🏪 Tingkatan Tempat",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 Jalan Kaki Maks (menit)", "diet": "🥗 Filter Diet",
         "diet_opts": ["Semua (All)", "Halal / No Pork", "Vegetarian"],
         "tabs": ["🍽️ 1. Jelajahi", "🎡 2. Putar Roda", "❤️ 3. Favorit", "➕ 4. Tambah Menu"],
-        "show": "✨ Menampilkan {n} tempat makan", "sort": "🔃 Urutkan",
+        "show": "✨ Menampilkan {n} tempat", "sort": "🔃 Urutkan",
         "sort_opts": ["⭐ Rating Tertinggi", "💰 Harga Termurah", "🚶 Terdekat"],
         "map": "📍 Google Maps", "save": "❤️ Simpan", "rem": "💔 Hapus",
         "t_save": "❤️ Tersimpan di Favorit! ✨", "t_rem": "💔 Dihapus dari Favorit!",
         "w_title": "🎡 Spin the Wheel! Roda Keberuntungan",
         "w_desc": "🔊 Nyalakan volume untuk efek suara detak & fanfare kemenangan!",
         "w_btn": "🎲 PUTAR RODA!", "w_win": "🎉 Pilihan Beruntung Hari Ini:",
-        "none": "Tidak ada makanan yang cocok dengan filter!",
+        "none": "Tidak ada menu yang cocok dengan filter!",
         "f_title": "❤️ Daftar Favorit Saya", "f_empty": "💛 Belum ada favorit. Simpan dulu di Tab 1!",
-        "a_title": "➕ Rekomendasikan Kuliner Baru", "a_desc": "Bagikan makanan favoritmu ke teman sekelas!",
-        "fn": "Nama Makanan / Tempat", "fc": "Tingkatan Tempat", "fd": "Label Diet",
-        "fp": "Harga (NTD)", "fw": "Jalan Kaki (menit)", "fr": "Deskripsi makanan & ulasan",
+        "a_title": "➕ Rekomendasikan Kuliner / Minuman Baru", "a_desc": "Bagikan makanan atau minuman favoritmu ke teman sekelas!",
+        "fn": "Nama Makanan / Minuman", "fc": "Tingkatan Tempat", "fd": "Label Diet",
+        "fp": "Harga (NTD)", "fw": "Jalan Kaki (menit)", "fr": "Deskripsi & ulasan singkat",
         "fsub": "🚀 Tambah Menu", "fok": "✅ Berhasil ditambahkan! Cek Tab 1 atau Roda Putar!"
     },
     "🇰🇷 한국어": {
-        "title": "🍢 CampusEats: 다국어 캠퍼스 맛집 가이드",
-        "sub": "💛 펑자대학교 근처 편의점, 야시장 간식, 레스토랑까지 한눈에! 💛",
+        "title": "🍢 CampusEats: 다국어 캠퍼스 맛집 & 음료 가이드",
+        "sub": "💛 펑자대학교 근처 편의점, 야시장 간식, 버블티, 카페, 레스토랑까지 한눈에! 💛",
         "filt": "🍋 스마트 필터", "bud": "💰 가격 범위 (NTD)",
-        "bud_opts": ["전체 가격", "$100 미만", "$100 – $200", "$200 – $500", "$500 이상 ($500+)"],
+        "bud_opts": ["전체 가격", "$100 미만", "$100 – $200", "$200 – $500", "$500 이상 ($500+)", "✏️ 직접 가격 입력"],
+        "min_p": "최소 (NTD)", "max_p": "최대 (NTD)",
         "tier": "🏪 식당 등급",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 최대 도보 (분)", "diet": "🥗 식단 필터",
         "diet_opts": ["전체 (All)", "Halal / No Pork 할랄·무돈육", "Vegetarian 채식"],
-        "tabs": ["🍽️ 1. 맛집 탐색", "🎡 2. 룰렛 돌리기", "❤️ 3. 즐겨찾기", "➕ 4. 맛집 추가"],
-        "show": "✨ 총 {n}개의 맛집 표시 중", "sort": "🔃 정렬",
+        "tabs": ["🍽️ 1. 맛집 탐색", "🎡 2. 룰렛 돌리기", "❤️ 3. 즐겨찾기", "➕ 4. 메뉴 추가"],
+        "show": "✨ 총 {n}개의 추천 표시 중", "sort": "🔃 정렬",
         "sort_opts": ["⭐ 평점 높은순", "💰 가격 낮은순", "🚶 거리 가까운순"],
         "map": "📍 Google 지도", "save": "❤️ 저장", "rem": "💔 삭제",
         "t_save": "❤️ 즐겨찾기에 저장됨! ✨", "t_rem": "💔 삭제되었습니다!",
-        "w_title": "🎡 행운의 음식 룰렛!",
+        "w_title": "🎡 행운의 음식·음료 룰렛!",
         "w_desc": "🔊 긴장감 넘치는 룰렛 효과음과 팡파르를 위해 소리를 켜세요!",
         "w_btn": "🎲 룰렛 돌리기!", "w_win": "🎉 오늘의 행운 추천:",
-        "none": "필터 조건에 맞는 음식이 없습니다!",
-        "f_title": "❤️ 저장한 맛집 목록", "f_empty": "💛 저장된 맛집이 없습니다. 첫 번째 탭에서 저장하세요!",
-        "a_title": "➕ 새로운 캠퍼스 맛집 추천", "a_desc": "학교 근처 맛집을 친구들과 공유해 보세요!",
-        "fn": "음식 / 가게 이름", "fc": "식당 등급", "fd": "식단 태그",
-        "fp": "가격 (NTD)", "fw": "도보 (분)", "fr": "음식 설명 및 리뷰",
+        "none": "필터 조건에 맞는 메뉴가 없습니다!",
+        "f_title": "❤️ 저장한 즐겨찾기 목록", "f_empty": "💛 저장된 항목이 없습니다. 첫 번째 탭에서 저장하세요!",
+        "a_title": "➕ 새로운 캠퍼스 맛집·음료 추천", "a_desc": "학교 근처 맛집이나 카페를 친구들과 공유해 보세요!",
+        "fn": "음식 / 음료 / 가게 이름", "fc": "식당 등급", "fd": "식단 태그",
+        "fp": "가격 (NTD)", "fw": "도보 (분)", "fr": "메뉴 설명 및 리뷰",
         "fsub": "🚀 추가하기", "fok": "✅ 추가 완료! 탐색 탭이나 룰렛에서 확인하세요!"
     },
     "🇯🇵 日本語": {
-        "title": "🍢 CampusEats：多言語キャンパスグルメガイド",
-        "sub": "💛 逢甲大学周辺のコンビニ・屋台・レストランをまとめて検索！ 💛",
+        "title": "🍢 CampusEats：多言語キャンパスグルメ＆ドリンクガイド",
+        "sub": "💛 逢甲大学周辺の屋台グルメ・タピオカ・カフェ・レストランをまとめて検索！ 💛",
         "filt": "🍋 スマートフィルター", "bud": "💰 価格帯 (NTD)",
-        "bud_opts": ["すべての価格", "$100 未満", "$100 – $200", "$200 – $500", "$500 以上 ($500+)"],
+        "bud_opts": ["すべての価格", "$100 未満", "$100 – $200", "$200 – $500", "$500 以上 ($500+)", "✏️ 価格を直接入力"],
+        "min_p": "下限 (NTD)", "max_p": "上限 (NTD)",
         "tier": "🏪 お店のタイプ",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 最大徒歩 (分)", "diet": "🥗 食事フィルター",
         "diet_opts": ["すべて (All)", "Halal / No Pork ハラール・豚肉なし", "Vegetarian ベジタリアン"],
         "tabs": ["🍽️ 1. グルメを探す", "🎡 2. ルーレット", "❤️ 3. お気に入り", "➕ 4. お店を追加"],
@@ -126,23 +131,24 @@ LANGS = {
         "sort_opts": ["⭐ 評価が高い順", "💰 価格が安い順", "🚶 距離が近い順"],
         "map": "📍 Googleマップ", "save": "❤️ 保存", "rem": "💔 解除",
         "t_save": "❤️ お気に入りに保存しました！ ✨", "t_rem": "💔 解除しました！",
-        "w_title": "🎡 グルメ回転ルーレット！",
+        "w_title": "🎡 グルメ＆ドリンク回転ルーレット！",
         "w_desc": "🔊 ドキドキの回転音とファンファーレを楽しむため音量をオンにしてね！",
-        "w_btn": "🎲 ルーレットを回す！", "w_win": "🎉 今日のラッキーグルメ：",
+        "w_btn": "🎲 ルーレットを回す！", "w_win": "🎉 今日のラッキーメニュー：",
         "none": "条件に一致するお店がありません！",
         "f_title": "❤️ お気に入りリスト", "f_empty": "💛 まだお気に入りがありません。タブ1から保存しよう！",
-        "a_title": "➕ 新しいグルメを推薦", "a_desc": "大学周辺のお気に入りをクラスメイトにシェア！",
-        "fn": "料理名 / お店の名前", "fc": "お店のタイプ", "fd": "食事タグ",
-        "fp": "価格 (NTD)", "fw": "徒歩 (分)", "fr": "料理の説明とレビュー",
+        "a_title": "➕ 新しいグルメ・ドリンクを推薦", "a_desc": "大学周辺のお気に入りをクラスメイトにシェア！",
+        "fn": "料理・ドリンク / お店の名前", "fc": "お店のタイプ", "fd": "食事タグ",
+        "fp": "価格 (NTD)", "fw": "徒歩 (分)", "fr": "説明とレビュー",
         "fsub": "🚀 追加する", "fok": "✅ 追加しました！一覧やルーレットで確認してね！"
     },
     "🇻🇳 Tiếng Việt": {
-        "title": "🍢 CampusEats: Cẩm Nang Ẩm Thực Đa Ngôn Ngữ",
-        "sub": "💛 Từ cửa hàng tiện lợi, ăn vặt chợ đêm đến nhà hàng quanh ĐH Phùng Giáp! 💛",
+        "title": "🍢 CampusEats: Cẩm Nang Ẩm Thực & Đồ Uống Đa Ngôn Ngữ",
+        "sub": "💛 Từ trà sữa, ăn vặt chợ đêm đến quán cà phê & nhà hàng quanh ĐH Phùng Giáp! 💛",
         "filt": "🍋 Bộ Lọc Thông Minh", "bud": "💰 Khoảng Giá (NTD)",
-        "bud_opts": ["Tất cả mức giá", "Dưới $100", "$100 – $200", "$200 – $500", "Trên $500 ($500+)"],
+        "bud_opts": ["Tất cả mức giá", "Dưới $100", "$100 – $200", "$200 – $500", "Trên $500 ($500+)", "✏️ Tự Nhập Giá"],
+        "min_p": "Tối thiểu (NTD)", "max_p": "Tối đa (NTD)",
         "tier": "🏪 Cấp Độ Quán",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 Đi Bộ Tối Đa (phút)", "diet": "🥗 Chế Độ Ăn",
         "diet_opts": ["Tất cả (All)", "Halal / No Pork", "Vegetarian"],
         "tabs": ["🍽️ 1. Khám Phá", "🎡 2. Vòng Quay", "❤️ 3. Yêu Thích", "➕ 4. Thêm Quán"],
@@ -150,23 +156,24 @@ LANGS = {
         "sort_opts": ["⭐ Đánh Giá Cao", "💰 Giá Thấp Nhất", "🚶 Gần Nhất"],
         "map": "📍 Google Maps", "save": "❤️ Lưu", "rem": "💔 Xóa",
         "t_save": "❤️ Đã lưu vào Yêu thích! ✨", "t_rem": "💔 Đã xóa!",
-        "w_title": "🎡 Vòng Quay May Mắn Chọn Món!",
+        "w_title": "🎡 Vòng Quay May Mắn Chọn Món & Đồ Uống!",
         "w_desc": "🔊 Bật âm thanh để nghe tiếng quay hồi hộp và nhạc chiến thắng!",
-        "w_btn": "🎲 QUAY NGAY!", "w_win": "🎉 Món Ngon May Mắn Hôm Nay:",
+        "w_btn": "🎲 QUAY NGAY!", "w_win": "🎉 Lựa Chọn May Mắn Hôm Nay:",
         "none": "Không có món nào phù hợp bộ lọc!",
         "f_title": "❤️ Danh Sách Yêu Thích", "f_empty": "💛 Chưa có món yêu thích. Hãy lưu ở Tab 1!",
-        "a_title": "➕ Gợi Ý Quán Ăn Mới", "a_desc": "Chia sẻ món ngon quanh trường với cả lớp!",
-        "fn": "Tên Món / Quán Ăn", "fc": "Cấp Độ Quán", "fd": "Nhãn Chế Độ Ăn",
-        "fp": "Giá (NTD)", "fw": "Đi Bộ (phút)", "fr": "Mô tả món ăn & đánh giá",
+        "a_title": "➕ Gợi Ý Quán Ăn / Đồ Uống Mới", "a_desc": "Chia sẻ món ngon quanh trường với cả lớp!",
+        "fn": "Tên Món / Đồ Uống / Quán", "fc": "Cấp Độ Quán", "fd": "Nhãn Chế Độ Ăn",
+        "fp": "Giá (NTD)", "fw": "Đi Bộ (phút)", "fr": "Mô tả & đánh giá ngắn",
         "fsub": "🚀 Thêm Món", "fok": "✅ Đã thêm thành công! Kiểm tra Tab 1 hoặc Vòng Quay!"
     },
     "🇹🇭 ภาษาไทย": {
-        "title": "🍢 CampusEats: คู่มืออาหารรอบมหาวิทยาลัยหลายภาษา",
-        "sub": "💛 ครบทั้งร้านสะดวกซื้อ สตรีทฟู้ด และร้านอาหารรอบมหาวิทยาลัยเฟิ่งเจี่ย! 💛",
+        "title": "🍢 CampusEats: คู่มืออาหารและเครื่องดื่มรอบมหาวิทยาลัย",
+        "sub": "💛 ครบทั้งชานมไข่มุก สตรีทฟู้ด คาเฟ่ และร้านอาหารรอบมหาวิทยาลัยเฟิ่งเจี่ย! 💛",
         "filt": "🍋 ตัวกรองอัจฉริยะ", "bud": "💰 ช่วงราคา (NTD)",
-        "bud_opts": ["ทุกราคา", "ต่ำกว่า $100", "$100 – $200", "$200 – $500", "มากกว่า $500 ($500+)"],
+        "bud_opts": ["ทุกราคา", "ต่ำกว่า $100", "$100 – $200", "$200 – $500", "มากกว่า $500 ($500+)", "✏️ กรอกราคาเอง"],
+        "min_p": "ต่ำสุด (NTD)", "max_p": "สูงสุด (NTD)",
         "tier": "🏪 ระดับร้านอาหาร",
-        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food 夜市小吃", "🍽️ Restaurant 餐廳"],
+        "tier_opts": ["🏪 Convenience Store 便利商店", "🍢 Street Food & Drinks 夜市小吃飲品", "🍽️ Restaurant & Café 餐廳咖啡廳"],
         "dist": "🚶 เดินสูงสุด (นาที)", "diet": "🥗 ประเภทอาหาร",
         "diet_opts": ["ทั้งหมด (All)", "Halal / No Pork", "Vegetarian มังสวิรัติ"],
         "tabs": ["🍽️ 1. สำรวจเมนู", "🎡 2. วงล้อสุ่ม", "❤️ 3. รายการโปรด", "➕ 4. แนะนำร้าน"],
@@ -174,14 +181,14 @@ LANGS = {
         "sort_opts": ["⭐ คะแนนสูงสุด", "💰 ราคาถูกสุด", "🚶 ใกล้ที่สุด"],
         "map": "📍 Google Maps", "save": "❤️ บันทึก", "rem": "💔 ลบ",
         "t_save": "❤️ บันทึกรายการโปรดแล้ว! ✨", "t_rem": "💔 ลบแล้ว!",
-        "w_title": "🎡 วงล้อเสี่ยงทายเมนูอาหาร!",
+        "w_title": "🎡 วงล้อเสี่ยงทายอาหารและเครื่องดื่ม!",
         "w_desc": "🔊 เปิดเสียงเพื่อลุ้นไปกับเสียงติ๊กๆ และเสียงดนตรีฉลอง!",
         "w_btn": "🎲 หมุนวงล้อเลย!", "w_win": "🎉 เมนูนำโชควันนี้:",
         "none": "ไม่มีเมนูที่ตรงกับตัวกรอง!",
         "f_title": "❤️ รายการโปรดของฉัน", "f_empty": "💛 ยังไม่มีรายการโปรด บันทึกได้ที่แท็บ 1!",
-        "a_title": "➕ แนะนำร้านอร่อยใหม่", "a_desc": "แชร์ร้านโปรดรอบมหาลัยให้เพื่อนร่วมชั้น!",
-        "fn": "ชื่ออาหาร / ชื่อร้าน", "fc": "ระดับร้านอาหาร", "fd": "ป้ายกำกับอาหาร",
-        "fp": "ราคา (NTD)", "fw": "เดิน (นาที)", "fr": "คำอธิบายอาหารและรีวิว",
+        "a_title": "➕ แนะนำร้านอาหารหรือเครื่องดื่มใหม่", "a_desc": "แชร์ร้านโปรดรอบมหาลัยให้เพื่อนร่วมชั้น!",
+        "fn": "ชื่ออาหาร / เครื่องดื่ม / ร้าน", "fc": "ระดับร้านอาหาร", "fd": "ป้ายกำกับอาหาร",
+        "fp": "ราคา (NTD)", "fw": "เดิน (นาที)", "fr": "คำอธิบายและรีวิวสั้นๆ",
         "fsub": "🚀 เพิ่มเมนู", "fok": "✅ เพิ่มเรียบร้อย! ดูได้ที่แท็บ 1 หรือวงล้อ!"
     }
 }
@@ -211,32 +218,46 @@ DEFAULT_DATA = [
         "tier": "🏪 Convenience Store 便利商店", "badge": "badge-cvs", "diet": "Halal / No Pork",
         "price": 85, "dist": 1, "rate": 4.6, "query": "逢甲大學 7-ELEVEN",
         "desc": {
-            "🇺🇸 English": "24/7 quick & budget-friendly microwave bento, tuna onigiri, and iced latte right outside campus!",
-            "🇹🇼 繁體中文": "24小時隨時可買的平價微波便當、鮪魚御飯糰與冰拿鐵，校門口轉角就到！",
-            "🇮🇩 Bahasa Indonesia": "Bento praktis 24 jam, onigiri tuna, dan kopi dingin hemat langsung di depan gerbang kampus!",
-            "🇰🇷 한국어": "캠퍼스 바로 앞에서 24시간 간편하게 즐기는 가성비 도시락, 참치 삼각김밥 & 아이스 라떼!",
-            "🇯🇵 日本語": "キャンパス目の前で24時間手軽に買えるコスパ抜群のお弁当・ツナおにぎり・アイスラテ！",
-            "🇻🇳 Tiếng Việt": "Cơm hộp tiện lợi 24/7, cơm nắm cá ngừ và cà phê sữa đá giá rẻ ngay cổng trường!",
-            "🇹🇭 ภาษาไทย": "ข้าวกล่องอุ่นร้อน โอนิกิริทูน่า และลาเต้เย็นราคาประหยัด เปิด 24 ชม. หน้ามหาลัย!"
+            "🇺🇸 English": "24/7 quick & budget-friendly microwave bento and tuna onigiri right outside the campus gate!",
+            "🇹🇼 繁體中文": "24小時隨時可買的平價微波便當與鮪魚御飯糰，校門口轉角就到！",
+            "🇮🇩 Bahasa Indonesia": "Bento praktis 24 jam dan onigiri tuna hemat langsung di depan gerbang kampus!",
+            "🇰🇷 한국어": "캠퍼스 바로 앞에서 24시간 간편하게 즐기는 가성비 도시락 & 참치 삼각김밥!",
+            "🇯🇵 日本語": "キャンパス目の前で24時間手軽に買えるコスパ抜群のお弁当・ツナおにぎり！",
+            "🇻🇳 Tiếng Việt": "Cơm hộp tiện lợi 24/7 và cơm nắm cá ngừ giá rẻ ngay cổng trường!",
+            "🇹🇭 ภาษาไทย": "ข้าวกล่องอุ่นร้อนและโอนิกิริทูน่าราคาประหยัด เปิด 24 ชม. หน้ามหาลัย!"
         }
     },
     {
-        "id": 2, "emoji": "🍠", "short": "🍠 FamilyMart", "name": "FamilyMart Sweet Potato & Tea 全家夯番薯組合",
-        "tier": "🏪 Convenience Store 便利商店", "badge": "badge-cvs", "diet": "Vegetarian",
-        "price": 65, "dist": 2, "rate": 4.7, "query": "逢甲大學 全家便利商店",
+        "id": 2, "emoji": "🧋", "short": "🧋 Boba Milk Tea", "name": "Brown Sugar Boba Milk Tea 黑糖珍珠鮮奶",
+        "tier": "🍢 Street Food & Drinks 夜市小吃飲品", "badge": "badge-street", "diet": "Vegetarian",
+        "price": 65, "dist": 2, "rate": 4.9, "query": "逢甲夜市 黑糖珍珠鮮奶",
         "desc": {
-            "🇺🇸 English": "Warm roasted Taiwanese sweet potato paired with unsweetened oolong tea — healthy & under $100!",
-            "🇹🇼 繁體中文": "香甜鬆軟的台農57號夯番薯搭配無糖烏龍茶，百元有找的健康輕食！",
-            "🇮🇩 Bahasa Indonesia": "Ubi panggang manis hangat khas Taiwan dengan teh oolong tawar — sehat & di bawah $100!",
-            "🇰🇷 한국어": "달콤한 대만 군고구마와 무가당 우롱차 세트 — $100 미만으로 즐기는 건강한 한 끼!",
-            "🇯🇵 日本語": "甘くてホクホクの台湾焼き芋と無糖ウーロン茶のヘルシーセット — $100以下でお得！",
-            "🇻🇳 Tiếng Việt": "Khoai lang nướng mật ngọt ấm nóng kèm trà ô long không đường — lành mạnh dưới $100!",
-            "🇹🇭 ภาษาไทย": "มันเผาไต้หวันหวานฉ่ำคู่กับชาอู่หลงไม่หวาน อิ่มอร่อยสุขภาพดีในงบไม่ถึง $100!"
+            "🇺🇸 English": "Iconic Taiwanese hand-shaken drink with warm caramelized brown-sugar pearls and fresh milk!",
+            "🇹🇼 繁體中文": "逢甲必喝經典手搖飲！現炒黑糖波霸搭配香濃鮮奶，Q彈不甜膩！",
+            "🇮🇩 Bahasa Indonesia": "Minuman khas Taiwan dengan boba gula aren hangat yang kenyal dan susu segar creamy!",
+            "🇰🇷 한국어": "따뜻한 흑당 타피오카 펄과 신선한 우유가 어우러진 대만 대표 버블티!",
+            "🇯🇵 日本語": "もちもちの温かい黒糖タピオカと濃厚ミルクが絶品の台湾定番ドリンク！",
+            "🇻🇳 Tiếng Việt": "Trà sữa tươi trân châu đường đen nấu ấm dẻo thơm — thức uống nhất định phải thử ở Phùng Giáp!",
+            "🇹🇭 ภาษาไทย": "ชานมไข่มุกบราวน์ชูการ์คั่วสด ไข่มุกอุ่นหนึบหนับกับนมสดแท้ เมนูดังย่านเฟิ่งเจี่ย!"
         }
     },
     {
-        "id": 3, "emoji": "🐙", "short": "🐙 Takoyaki", "name": "Osaka Takoyaki 日式章魚燒",
-        "tier": "🍢 Street Food 夜市小吃", "badge": "badge-street", "diet": "Halal / No Pork",
+        "id": 3, "emoji": "🍹", "short": "🍹 Fruit Tea", "name": "Passionfruit Boba Green Tea 百香雙響炮",
+        "tier": "🍢 Street Food & Drinks 夜市小吃飲品", "badge": "badge-street", "diet": "Vegetarian",
+        "price": 60, "dist": 3, "rate": 4.8, "query": "逢甲 飲料店 百香雙響炮",
+        "desc": {
+            "🇺🇸 English": "Refreshing iced jasmine green tea loaded with tangy Taiwanese passionfruit, boba & coconut jelly!",
+            "🇹🇼 繁體中文": "酸甜百香果綠茶加上珍珠與椰果雙重口感，夏天消暑解渴第一名！",
+            "🇮🇩 Bahasa Indonesia": "Es teh hijau melati dengan markisa segar, boba, dan nata de coco — asam manis menyegarkan!",
+            "🇰🇷 한국어": "상큼한 패션후르츠 녹차에 타피오카 펄과 나타드코코가 가득 들어간 시원한 음료!",
+            "🇯🇵 日本語": "爽やかなパッションフルーツ緑茶にタピオカとナタデココが入った人気ドリンク！",
+            "🇻🇳 Tiếng Việt": "Trà xanh chanh dây chua ngọt kết hợp trân châu và thạch dừa giòn sần sật cực giải nhiệt!",
+            "🇹🇭 ภาษาไทย": "ชาเขียวมะลิเสาวรสเปรี้ยวหวาน ใส่ทั้งไข่มุกและวุ้นมะพร้าว เคี้ยวเพลินสดชื่นสุดๆ!"
+        }
+    },
+    {
+        "id": 4, "emoji": "🐙", "short": "🐙 Takoyaki", "name": "Osaka Takoyaki 日式章魚燒",
+        "tier": "🍢 Street Food & Drinks 夜市小吃飲品", "badge": "badge-street", "diet": "Halal / No Pork",
         "price": 65, "dist": 3, "rate": 4.8, "query": "逢甲夜市 日式章魚燒",
         "desc": {
             "🇺🇸 English": "Japanese savory octopus balls topped with bonito flakes & mayo — crispy outside, soft inside!",
@@ -249,8 +270,8 @@ DEFAULT_DATA = [
         }
     },
     {
-        "id": 4, "emoji": "🥙", "short": "🥙 Halal Kebab", "name": "Halal Chicken Kebab 清真沙威瑪",
-        "tier": "🍢 Street Food 夜市小吃", "badge": "badge-street", "diet": "Halal / No Pork",
+        "id": 5, "emoji": "🥙", "short": "🥙 Halal Kebab", "name": "Halal Chicken Kebab 清真沙威瑪",
+        "tier": "🍢 Street Food & Drinks 夜市小吃飲品", "badge": "badge-street", "diet": "Halal / No Pork",
         "price": 120, "dist": 5, "rate": 4.8, "query": "逢甲 清真 沙威瑪",
         "desc": {
             "🇺🇸 English": "Certified Halal spiced grilled chicken wrap loaded with fresh veggies & garlic sauce!",
@@ -263,22 +284,36 @@ DEFAULT_DATA = [
         }
     },
     {
-        "id": 5, "emoji": "🍲", "short": "🍲 Hotpot", "name": "Feng Chia Stone Hotpot 逢甲石頭小火鍋",
-        "tier": "🍽️ Restaurant 餐廳", "badge": "badge-rest", "diet": "Halal / No Pork",
+        "id": 6, "emoji": "🍵", "short": "🍵 Matcha Café", "name": "Uji Matcha Latte & Tart Café 宇治抹茶咖啡廳",
+        "tier": "🍽️ Restaurant & Café 餐廳咖啡廳", "badge": "badge-rest", "diet": "Vegetarian",
+        "price": 220, "dist": 5, "rate": 4.8, "query": "逢甲 抹茶 咖啡廳",
+        "desc": {
+            "🇺🇸 English": "Cozy study café ($200–$500 tier) serving ceremonial Japanese matcha latte & handmade desserts!",
+            "🇹🇼 繁體中文": "適合讀書聊天的質感咖啡廳（200–500元價位），提供濃厚宇治抹茶拿鐵與手作甜點！",
+            "🇮🇩 Bahasa Indonesia": "Kafe nyaman untuk nugas (kelas $200–$500) dengan Uji matcha latte autentik & dessert homemade!",
+            "🇰🇷 한국어": "공부하기 좋은 아늑한 카페 ($200–$500대) — 진한 우지 말차 라떼와 수제 디저트 전문!",
+            "🇯🇵 日本語": "勉強にもぴったりの落ち着いたカフェ（$200〜$500価格帯・本格宇治抹茶ラテ＆スイーツ）！",
+            "🇻🇳 Tiếng Việt": "Quán cà phê ấm cúng để học bài (tầm giá $200–$500) phục vụ matcha latte Nhật & bánh ngọt!",
+            "🇹🇭 ภาษาไทย": "คาเฟ่บรรยากาศดีเหมาะนั่งอ่านหนังสือ (ช่วงราคา $200–$500) เสิร์ฟอุจิมัทฉะลาเต้และขนมโฮมเมด!"
+        }
+    },
+    {
+        "id": 7, "emoji": "🍲", "short": "🍲 Hotpot", "name": "Feng Chia Stone Hotpot 逢甲石頭小火鍋",
+        "tier": "🍽️ Restaurant & Café 餐廳咖啡廳", "badge": "badge-rest", "diet": "Halal / No Pork",
         "price": 280, "dist": 6, "rate": 4.8, "query": "逢甲 石頭火鍋",
         "desc": {
-            "🇺🇸 English": "Cozy sit-down individual hotpot restaurant ($200–$500 tier) with beef/seafood broth & free drinks!",
-            "🇹🇼 繁體中文": "舒適內用個人石頭小火鍋（200–500元價位），可選牛肉或海鮮鍋，附飲料與冰淇淋無限享用！",
+            "🇺🇸 English": "Sit-down individual hotpot restaurant ($200–$500 tier) with beef/seafood broth & free-flow drinks!",
+            "🇹🇼 繁體中文": "舒適內用個人石頭小火鍋（200–500元價位），可選牛肉或海鮮鍋，附飲料無限暢飲！",
             "🇮🇩 Bahasa Indonesia": "Restoran hotpot personal nyaman (kelas $200–$500) pilihan daging sapi/seafood + free minuman!",
-            "🇰🇷 한국어": "소고기·해산물 육수를 선택할 수 있는 아늑한 1인 훠궈 레스토랑 ($200–$500대, 음료 무제한)!",
+            "🇰🇷 한국어": "소고기·해산물 육수를 선택할 수 있는 1인 훠궈 레스토랑 ($200–$500대, 음료 무제한)!",
             "🇯🇵 日本語": "牛肉や海鮮スープが選べる一人鍋レストラン（$200〜$500価格帯・ドリンクバー付き）！",
             "🇻🇳 Tiếng Việt": "Nhà hàng lẩu cá nhân ấm cúng (tầm giá $200–$500) chọn bò/hải sản kèm nước uống miễn phí!",
             "🇹🇭 ภาษาไทย": "ร้านชาบูหม้อไฟส่วนตัวนั่งสบาย (ช่วงราคา $200–$500) เลือกเนื้อหรือซีฟู้ด ฟรีเครื่องดื่ม!"
         }
     },
     {
-        "id": 6, "emoji": "🥩", "short": "🥩 Yakiniku", "name": "Taichung Premium Yakiniku 逢甲精緻燒肉餐廳",
-        "tier": "🍽️ Restaurant 餐廳", "badge": "badge-rest", "diet": "Halal / No Pork",
+        "id": 8, "emoji": "🥩", "short": "🥩 Yakiniku", "name": "Taichung Premium Yakiniku 逢甲精緻燒肉餐廳",
+        "tier": "🍽️ Restaurant & Café 餐廳咖啡廳", "badge": "badge-rest", "diet": "Halal / No Pork",
         "price": 580, "dist": 8, "rate": 4.9, "query": "逢甲 燒肉 餐廳",
         "desc": {
             "🇺🇸 English": "Upscale charcoal-grilled wagyu & seafood set restaurant ($500+ tier) — great for group celebrations!",
@@ -315,6 +350,15 @@ st.divider()
 
 st.sidebar.header(T["filt"])
 bud_idx = st.sidebar.selectbox(T["bud"], range(len(T["bud_opts"])), format_func=lambda i: T["bud_opts"][i])
+
+custom_min, custom_max = 0, 2000
+if bud_idx == 5:
+    sc1, sc2 = st.sidebar.columns(2)
+    with sc1:
+        custom_min = st.number_input(T["min_p"], min_value=0, max_value=2000, value=50, step=10)
+    with sc2:
+        custom_max = st.number_input(T["max_p"], min_value=0, max_value=5000, value=300, step=10)
+
 tiers = st.sidebar.multiselect(T["tier"], T["tier_opts"], default=T["tier_opts"])
 dist = st.sidebar.slider(T["dist"], 1, 15, 10)
 diet_choice = st.sidebar.selectbox(T["diet"], T["diet_opts"])
@@ -325,6 +369,7 @@ def match_budget(price, idx):
     if idx == 2: return 100 <= price <= 200
     if idx == 3: return 200 < price <= 500
     if idx == 4: return price > 500
+    if idx == 5: return custom_min <= price <= custom_max
     return True
 
 def match_diet(item_diet, choice):
@@ -409,20 +454,20 @@ with tab4:
     st.subheader(T["a_title"])
     st.write(T["a_desc"])
     with st.form("add_form", clear_on_submit=True):
-        nn = st.text_input(T["fn"], placeholder="e.g., Curry Rice 咖哩飯")
+        nn = st.text_input(T["fn"], placeholder="e.g., Taro Ball Milk Tea 芋圓鮮奶茶")
         c1, c2 = st.columns(2)
         with c1:
             nc = st.selectbox(T["fc"], T["tier_opts"])
-            np = st.number_input(T["fp"], 20, 2000, 150, 10)
+            np = st.number_input(T["fp"], 20, 2000, 75, 5)
         with c2:
             nd = st.selectbox(T["fd"], ["Halal / No Pork", "Vegetarian", "Regular"])
             nw = st.number_input(T["fw"], 1, 20, 4)
-        nr = st.text_input(T["fr"], placeholder="Rich Japanese curry near campus! 濃郁日式咖哩飯！")
+        nr = st.text_input(T["fr"], placeholder="Chewy taro balls with fresh milk! Q彈芋圓鮮奶茶！")
         if st.form_submit_button(T["fsub"]) and nn.strip():
             bmap = {
                 "🏪 Convenience Store 便利商店": "badge-cvs",
-                "🍢 Street Food 夜市小吃": "badge-street",
-                "🍽️ Restaurant 餐廳": "badge-rest"
+                "🍢 Street Food & Drinks 夜市小吃飲品": "badge-street",
+                "🍽️ Restaurant & Café 餐廳咖啡廳": "badge-rest"
             }
             txt = nr.strip() or "Recommended by classmate! 同學推薦美食！"
             st.session_state.food_data.append({
